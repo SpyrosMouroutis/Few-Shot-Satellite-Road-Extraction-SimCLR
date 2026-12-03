@@ -1,0 +1,50 @@
+﻿=== Eval split=1pct seed=42 (1x Single-Pass) ===
+[Random-Init | 1x] Test t=0.50 IoU: 26.02% (Dice: 41.30%) | Test Cal (val t=0.50) IoU: 26.02% (Dice: 41.30%)
+[ImageNet    | 1x] Test t=0.50 IoU: 44.03% (Dice: 61.14%) | Test Cal (val t=0.55) IoU: 44.07% (Dice: 61.18%)
+[SimCLR      | 1x] Test t=0.50 IoU: 38.52% (Dice: 55.61%) | Test Cal (val t=0.55) IoU: 38.49% (Dice: 55.58%)
+=== Eval split=1pct seed=42 (8x D4 TTA) ===
+[Random-Init | 8x] Test t=0.50 IoU: 27.50% (Dice: 43.13%) | Test Cal (val t=0.45) IoU: 27.63% (Dice: 43.30%)
+[ImageNet    | 8x] Test t=0.50 IoU: 45.47% (Dice: 62.52%) | Test Cal (val t=0.55) IoU: 45.42% (Dice: 62.47%)
+[SimCLR      | 8x] Test t=0.50 IoU: 39.97% (Dice: 57.11%) | Test Cal (val t=0.55) IoU: 39.75% (Dice: 56.88%)
+Saved test comparison grid to results\05_clean_3seed\comparison_test_8x_1pct.png
+=== Eval split=5pct seed=42 (1x Single-Pass) ===
+[Random-Init | 1x] Test t=0.50 IoU: 43.80% (Dice: 60.91%) | Test Cal (val t=0.60) IoU: 43.67% (Dice: 60.79%)
+[ImageNet    | 1x] Test t=0.50 IoU: 51.82% (Dice: 68.27%) | Test Cal (val t=0.60) IoU: 51.77% (Dice: 68.22%)
+[SimCLR      | 1x] Test t=0.50 IoU: 47.51% (Dice: 64.41%) | Test Cal (val t=0.60) IoU: 47.45% (Dice: 64.36%)
+=== Eval split=5pct seed=42 (8x D4 TTA) ===
+[Random-Init | 8x] Test t=0.50 IoU: 44.84% (Dice: 61.91%) | Test Cal (val t=0.55) IoU: 44.71% (Dice: 61.79%)
+[ImageNet    | 8x] Test t=0.50 IoU: 53.66% (Dice: 69.85%) | Test Cal (val t=0.50) IoU: 53.66% (Dice: 69.85%)
+[SimCLR      | 8x] Test t=0.50 IoU: 48.69% (Dice: 65.49%) | Test Cal (val t=0.50) IoU: 48.69% (Dice: 65.49%)
+Saved test comparison grid to results\05_clean_3seed\comparison_test_8x_5pct.png
+=== Eval split=1pct seed=123 (1x Single-Pass) ===
+[Random-Init | 1x] Test t=0.50 IoU: 18.01% (Dice: 30.52%) | Test Cal (val t=0.50) IoU: 18.01% (Dice: 30.52%)
+[ImageNet    | 1x] Test t=0.50 IoU: 40.75% (Dice: 57.90%) | Test Cal (val t=0.60) IoU: 41.82% (Dice: 58.98%)
+[SimCLR      | 1x] Test t=0.50 IoU: 36.03% (Dice: 52.97%) | Test Cal (val t=0.60) IoU: 37.63% (Dice: 54.69%)
+=== Eval split=1pct seed=123 (8x D4 TTA) ===
+[Random-Init | 8x] Test t=0.50 IoU: 18.31% (Dice: 30.95%) | Test Cal (val t=0.45) IoU: 17.78% (Dice: 30.19%)
+[ImageNet    | 8x] Test t=0.50 IoU: 44.12% (Dice: 61.22%) | Test Cal (val t=0.55) IoU: 44.36% (Dice: 61.46%)
+[SimCLR      | 8x] Test t=0.50 IoU: 38.92% (Dice: 56.04%) | Test Cal (val t=0.60) IoU: 39.33% (Dice: 56.45%)
+=== Eval split=5pct seed=123 (1x Single-Pass) ===
+[Random-Init | 1x] Test t=0.50 IoU: 43.47% (Dice: 60.60%) | Test Cal (val t=0.60) IoU: 43.40% (Dice: 60.53%)
+[ImageNet    | 1x] Test t=0.50 IoU: 51.68% (Dice: 68.15%) | Test Cal (val t=0.60) IoU: 51.57% (Dice: 68.05%)
+[SimCLR      | 1x] Test t=0.50 IoU: 46.69% (Dice: 63.66%) | Test Cal (val t=0.60) IoU: 46.61% (Dice: 63.59%)
+=== Eval split=5pct seed=123 (8x D4 TTA) ===
+[Random-Init | 8x] Test t=0.50 IoU: 44.26% (Dice: 61.36%) | Test Cal (val t=0.55) IoU: 44.14% (Dice: 61.25%)
+[ImageNet    | 8x] Test t=0.50 IoU: 53.46% (Dice: 69.68%) | Test Cal (val t=0.50) IoU: 53.46% (Dice: 69.68%)
+[SimCLR      | 8x] Test t=0.50 IoU: 48.19% (Dice: 65.04%) | Test Cal (val t=0.50) IoU: 48.19% (Dice: 65.04%)
+=== Eval split=1pct seed=999 (1x Single-Pass) ===
+[Random-Init | 1x] Test t=0.50 IoU: 17.42% (Dice: 29.67%) | Test Cal (val t=0.50) IoU: 17.42% (Dice: 29.67%)
+[ImageNet    | 1x] Test t=0.50 IoU: 40.90% (Dice: 58.06%) | Test Cal (val t=0.65) IoU: 43.80% (Dice: 60.92%)
+[SimCLR      | 1x] Test t=0.50 IoU: 36.62% (Dice: 53.61%) | Test Cal (val t=0.55) IoU: 36.78% (Dice: 53.78%)
+=== Eval split=1pct seed=999 (8x D4 TTA) ===
+[Random-Init | 8x] Test t=0.50 IoU: 17.99% (Dice: 30.50%) | Test Cal (val t=0.50) IoU: 17.99% (Dice: 30.50%)
+[ImageNet    | 8x] Test t=0.50 IoU: 45.39% (Dice: 62.44%) | Test Cal (val t=0.60) IoU: 46.02% (Dice: 63.03%)
+[SimCLR      | 8x] Test t=0.50 IoU: 39.31% (Dice: 56.43%) | Test Cal (val t=0.55) IoU: 39.24% (Dice: 56.36%)
+=== Eval split=5pct seed=999 (1x Single-Pass) ===
+[Random-Init | 1x] Test t=0.50 IoU: 44.05% (Dice: 61.16%) | Test Cal (val t=0.60) IoU: 44.04% (Dice: 61.15%)
+[ImageNet    | 1x] Test t=0.50 IoU: 51.86% (Dice: 68.30%) | Test Cal (val t=0.55) IoU: 51.83% (Dice: 68.27%)
+[SimCLR      | 1x] Test t=0.50 IoU: 47.05% (Dice: 63.99%) | Test Cal (val t=0.55) IoU: 46.98% (Dice: 63.93%)
+=== Eval split=5pct seed=999 (8x D4 TTA) ===
+[Random-Init | 8x] Test t=0.50 IoU: 44.90% (Dice: 61.98%) | Test Cal (val t=0.55) IoU: 44.78% (Dice: 61.86%)
+[ImageNet    | 8x] Test t=0.50 IoU: 53.52% (Dice: 69.72%) | Test Cal (val t=0.50) IoU: 53.52% (Dice: 69.72%)
+[SimCLR      | 8x] Test t=0.50 IoU: 47.92% (Dice: 64.79%) | Test Cal (val t=0.45) IoU: 47.95% (Dice: 64.82%)

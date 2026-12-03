@@ -1,0 +1,159 @@
+﻿=== 1. Supervised ImageNet Baseline (1% & 5%, seed=42) ===
+[ImageNet | fraction=1% | seed=42] Train tiles: 471 | Val tiles: 8343
+Loaded ImageNet-1K pre-trained ResNet-18 encoder
+  [Epoch 01/15] Loss: 0.6924 | Val IoU: 15.06% | Val Dice: 26.18% | Best IoU: 15.06% | 32.7s
+  [Epoch 02/15] Loss: 0.6315 | Val IoU: 26.91% | Val Dice: 42.41% | Best IoU: 26.91% | 18.0s
+  [Epoch 03/15] Loss: 0.5995 | Val IoU: 36.57% | Val Dice: 53.55% | Best IoU: 36.57% | 18.1s
+  [Epoch 04/15] Loss: 0.5779 | Val IoU: 40.27% | Val Dice: 57.42% | Best IoU: 40.27% | 17.7s
+  [Epoch 05/15] Loss: 0.5600 | Val IoU: 40.28% | Val Dice: 57.42% | Best IoU: 40.28% | 17.6s
+  [Epoch 06/15] Loss: 0.5425 | Val IoU: 34.38% | Val Dice: 51.17% | Best IoU: 40.28% | 17.5s
+  [Epoch 07/15] Loss: 0.5297 | Val IoU: 42.99% | Val Dice: 60.13% | Best IoU: 42.99% | 17.8s
+  [Epoch 08/15] Loss: 0.5158 | Val IoU: 43.01% | Val Dice: 60.15% | Best IoU: 43.01% | 18.0s
+  [Epoch 09/15] Loss: 0.5029 | Val IoU: 43.92% | Val Dice: 61.03% | Best IoU: 43.92% | 18.7s
+  [Epoch 10/15] Loss: 0.4948 | Val IoU: 45.61% | Val Dice: 62.65% | Best IoU: 45.61% | 18.2s
+  [Epoch 11/15] Loss: 0.4845 | Val IoU: 44.74% | Val Dice: 61.82% | Best IoU: 45.61% | 19.1s
+  [Epoch 12/15] Loss: 0.4787 | Val IoU: 46.62% | Val Dice: 63.60% | Best IoU: 46.62% | 19.9s
+  [Epoch 13/15] Loss: 0.4736 | Val IoU: 47.38% | Val Dice: 64.29% | Best IoU: 47.38% | 19.1s
+  [Epoch 14/15] Loss: 0.4699 | Val IoU: 47.29% | Val Dice: 64.22% | Best IoU: 47.38% | 19.0s
+  [Epoch 15/15] Loss: 0.4708 | Val IoU: 47.52% | Val Dice: 64.42% | Best IoU: 47.52% | 19.5s
+[ImageNet | fraction=5% | seed=42] Train tiles: 2355 | Val tiles: 8343
+Loaded ImageNet-1K pre-trained ResNet-18 encoder
+  [Epoch 01/15] Loss: 0.6144 | Val IoU: 41.62% | Val Dice: 58.78% | Best IoU: 41.62% | 42.8s
+  [Epoch 02/15] Loss: 0.5155 | Val IoU: 41.29% | Val Dice: 58.45% | Best IoU: 41.62% | 28.7s
+  [Epoch 03/15] Loss: 0.4453 | Val IoU: 44.33% | Val Dice: 61.42% | Best IoU: 44.33% | 27.4s
+  [Epoch 04/15] Loss: 0.3835 | Val IoU: 45.52% | Val Dice: 62.57% | Best IoU: 45.52% | 28.3s
+  [Epoch 05/15] Loss: 0.3375 | Val IoU: 47.86% | Val Dice: 64.74% | Best IoU: 47.86% | 27.1s
+  [Epoch 06/15] Loss: 0.3077 | Val IoU: 48.96% | Val Dice: 65.73% | Best IoU: 48.96% | 27.3s
+  [Epoch 07/15] Loss: 0.2804 | Val IoU: 49.30% | Val Dice: 66.04% | Best IoU: 49.30% | 26.9s
+  [Epoch 08/15] Loss: 0.2655 | Val IoU: 49.46% | Val Dice: 66.18% | Best IoU: 49.46% | 27.1s
+  [Epoch 09/15] Loss: 0.2524 | Val IoU: 51.49% | Val Dice: 67.98% | Best IoU: 51.49% | 26.9s
+  [Epoch 10/15] Loss: 0.2380 | Val IoU: 53.46% | Val Dice: 69.67% | Best IoU: 53.46% | 27.2s
+  [Epoch 11/15] Loss: 0.2261 | Val IoU: 54.01% | Val Dice: 70.14% | Best IoU: 54.01% | 26.6s
+  [Epoch 12/15] Loss: 0.2166 | Val IoU: 54.53% | Val Dice: 70.58% | Best IoU: 54.53% | 26.8s
+  [Epoch 13/15] Loss: 0.2078 | Val IoU: 55.17% | Val Dice: 71.11% | Best IoU: 55.17% | 26.9s
+  [Epoch 14/15] Loss: 0.2036 | Val IoU: 55.83% | Val Dice: 71.66% | Best IoU: 55.83% | 26.7s
+  [Epoch 15/15] Loss: 0.2013 | Val IoU: 55.93% | Val Dice: 71.73% | Best IoU: 55.93% | 26.8s
+=== 2. Frozen-Encoder Probing (1% split, seed=42) ===
+[Random-Init-Frozen | fraction=1% | seed=42] Train tiles: 471 | Val tiles: 8343
+  [Epoch 01/15] Loss: 0.7094 | Val IoU: 7.76% | Val Dice: 14.40% | Best IoU: 7.76% | 30.0s
+  [Epoch 02/15] Loss: 0.6666 | Val IoU: 3.60% | Val Dice: 6.96% | Best IoU: 7.76% | 18.2s
+  [Epoch 03/15] Loss: 0.6491 | Val IoU: 2.99% | Val Dice: 5.80% | Best IoU: 7.76% | 18.3s
+  [Epoch 04/15] Loss: 0.6377 | Val IoU: 7.39% | Val Dice: 13.76% | Best IoU: 7.76% | 18.3s
+  [Epoch 05/15] Loss: 0.6278 | Val IoU: 2.74% | Val Dice: 5.34% | Best IoU: 7.76% | 18.2s
+  [Epoch 06/15] Loss: 0.6162 | Val IoU: 1.84% | Val Dice: 3.62% | Best IoU: 7.76% | 17.8s
+  [Epoch 07/15] Loss: 0.6089 | Val IoU: 8.01% | Val Dice: 14.83% | Best IoU: 8.01% | 18.5s
+  [Epoch 08/15] Loss: 0.6026 | Val IoU: 10.57% | Val Dice: 19.13% | Best IoU: 10.57% | 18.3s
+  [Epoch 09/15] Loss: 0.5984 | Val IoU: 10.24% | Val Dice: 18.58% | Best IoU: 10.57% | 18.5s
+  [Epoch 10/15] Loss: 0.5935 | Val IoU: 15.22% | Val Dice: 26.41% | Best IoU: 15.22% | 18.7s
+  [Epoch 11/15] Loss: 0.5887 | Val IoU: 15.28% | Val Dice: 26.51% | Best IoU: 15.28% | 18.2s
+  [Epoch 12/15] Loss: 0.5845 | Val IoU: 15.64% | Val Dice: 27.04% | Best IoU: 15.64% | 17.6s
+  [Epoch 13/15] Loss: 0.5821 | Val IoU: 15.47% | Val Dice: 26.79% | Best IoU: 15.64% | 17.2s
+  [Epoch 14/15] Loss: 0.5800 | Val IoU: 15.91% | Val Dice: 27.46% | Best IoU: 15.91% | 17.6s
+  [Epoch 15/15] Loss: 0.5805 | Val IoU: 16.05% | Val Dice: 27.66% | Best IoU: 16.05% | 17.5s
+[ImageNet-Frozen | fraction=1% | seed=42] Train tiles: 471 | Val tiles: 8343
+Loaded ImageNet-1K pre-trained ResNet-18 encoder
+  [Epoch 01/15] Loss: 0.6986 | Val IoU: 15.05% | Val Dice: 26.16% | Best IoU: 15.05% | 31.5s
+  [Epoch 02/15] Loss: 0.6423 | Val IoU: 18.93% | Val Dice: 31.83% | Best IoU: 18.93% | 18.1s
+  [Epoch 03/15] Loss: 0.6120 | Val IoU: 29.71% | Val Dice: 45.81% | Best IoU: 29.71% | 17.5s
+  [Epoch 04/15] Loss: 0.5889 | Val IoU: 35.04% | Val Dice: 51.90% | Best IoU: 35.04% | 17.2s
+  [Epoch 05/15] Loss: 0.5721 | Val IoU: 35.80% | Val Dice: 52.73% | Best IoU: 35.80% | 16.5s
+  [Epoch 06/15] Loss: 0.5564 | Val IoU: 37.31% | Val Dice: 54.35% | Best IoU: 37.31% | 16.8s
+  [Epoch 07/15] Loss: 0.5407 | Val IoU: 38.63% | Val Dice: 55.73% | Best IoU: 38.63% | 16.7s
+  [Epoch 08/15] Loss: 0.5276 | Val IoU: 37.93% | Val Dice: 55.00% | Best IoU: 38.63% | 16.3s
+  [Epoch 09/15] Loss: 0.5145 | Val IoU: 39.73% | Val Dice: 56.86% | Best IoU: 39.73% | 16.8s
+  [Epoch 10/15] Loss: 0.5050 | Val IoU: 40.14% | Val Dice: 57.29% | Best IoU: 40.14% | 16.7s
+  [Epoch 11/15] Loss: 0.4975 | Val IoU: 40.29% | Val Dice: 57.44% | Best IoU: 40.29% | 16.5s
+  [Epoch 12/15] Loss: 0.4902 | Val IoU: 40.23% | Val Dice: 57.38% | Best IoU: 40.29% | 16.2s
+  [Epoch 13/15] Loss: 0.4874 | Val IoU: 40.76% | Val Dice: 57.91% | Best IoU: 40.76% | 16.5s
+  [Epoch 14/15] Loss: 0.4831 | Val IoU: 41.10% | Val Dice: 58.25% | Best IoU: 41.10% | 16.6s
+  [Epoch 15/15] Loss: 0.4844 | Val IoU: 41.10% | Val Dice: 58.25% | Best IoU: 41.10% | 16.7s
+[SimCLR-Frozen | fraction=1% | seed=42] Train tiles: 471 | Val tiles: 8343
+Loaded SSL encoder from results\01_subset_10k_pretrain\encoder_ssl_full.pt (missing=['fc.weight', 'fc.bias'], unexpected=[])
+  [Epoch 01/15] Loss: 0.6978 | Val IoU: 11.73% | Val Dice: 21.00% | Best IoU: 11.73% | 28.7s
+  [Epoch 02/15] Loss: 0.6376 | Val IoU: 27.85% | Val Dice: 43.56% | Best IoU: 27.85% | 16.5s
+  [Epoch 03/15] Loss: 0.6105 | Val IoU: 31.53% | Val Dice: 47.94% | Best IoU: 31.53% | 16.7s
+  [Epoch 04/15] Loss: 0.5901 | Val IoU: 30.90% | Val Dice: 47.21% | Best IoU: 31.53% | 16.4s
+  [Epoch 05/15] Loss: 0.5755 | Val IoU: 32.49% | Val Dice: 49.04% | Best IoU: 32.49% | 16.6s
+  [Epoch 06/15] Loss: 0.5603 | Val IoU: 34.12% | Val Dice: 50.88% | Best IoU: 34.12% | 16.8s
+  [Epoch 07/15] Loss: 0.5442 | Val IoU: 33.56% | Val Dice: 50.25% | Best IoU: 34.12% | 16.6s
+  [Epoch 08/15] Loss: 0.5340 | Val IoU: 33.82% | Val Dice: 50.54% | Best IoU: 34.12% | 16.5s
+  [Epoch 09/15] Loss: 0.5222 | Val IoU: 34.90% | Val Dice: 51.74% | Best IoU: 34.90% | 16.7s
+  [Epoch 10/15] Loss: 0.5131 | Val IoU: 36.03% | Val Dice: 52.97% | Best IoU: 36.03% | 16.8s
+  [Epoch 11/15] Loss: 0.5053 | Val IoU: 36.07% | Val Dice: 53.02% | Best IoU: 36.07% | 16.7s
+  [Epoch 12/15] Loss: 0.4978 | Val IoU: 36.22% | Val Dice: 53.17% | Best IoU: 36.22% | 16.9s
+  [Epoch 13/15] Loss: 0.4935 | Val IoU: 36.31% | Val Dice: 53.27% | Best IoU: 36.31% | 16.7s
+  [Epoch 14/15] Loss: 0.4907 | Val IoU: 36.77% | Val Dice: 53.77% | Best IoU: 36.77% | 16.8s
+  [Epoch 15/15] Loss: 0.4916 | Val IoU: 37.02% | Val Dice: 54.04% | Best IoU: 37.02% | 16.6s
+=== 3. Full 8x D4 TTA Evaluation (1% & 5% splits) ===
+[Random-Init + 8x TTA] t=0.50 IoU: 36.56% (Dice: 53.54%) | Cal (t=0.50) IoU: 36.56% (Dice: 53.54%)
+[ImageNet    + 8x TTA] t=0.50 IoU: 49.10% (Dice: 65.86%) | Cal (t=0.50) IoU: 49.10% (Dice: 65.86%)
+[SimCLR      + 8x TTA] t=0.50 IoU: 44.73% (Dice: 61.81%) | Cal (t=0.55) IoU: 44.97% (Dice: 62.04%)
+Saved TTA comparison grid to results\04_part1_extensions\comparison_8x_tta_1pct.png
+[Random-Init + 8x TTA] t=0.50 IoU: 50.03% (Dice: 66.69%) | Cal (t=0.40) IoU: 50.50% (Dice: 67.11%)
+[ImageNet    + 8x TTA] t=0.50 IoU: 56.96% (Dice: 72.58%) | Cal (t=0.40) IoU: 57.51% (Dice: 73.03%)
+[SimCLR      + 8x TTA] t=0.50 IoU: 52.80% (Dice: 69.11%) | Cal (t=0.40) IoU: 53.27% (Dice: 69.51%)
+Saved TTA comparison grid to results\04_part1_extensions\comparison_8x_tta_5pct.png
+=== Differential-LR SimCLR Fine-Tuning (enc_lr=1e-4, dec_lr=1e-3, 25 epochs) ===
+[SimCLR | fraction=1% | seed=42 | enc_lr=0.0001 | dec_lr=0.001] Train tiles: 471 | Val tiles: 8343
+Loaded SSL encoder from results\01_subset_10k_pretrain\encoder_ssl_full.pt (missing=['fc.weight', 'fc.bias'], unexpected=[])
+  [Epoch 01/25] Loss: 0.6941 | Val IoU: 14.22% | Val Dice: 24.90% | Best IoU: 14.22% | 33.7s
+  [Epoch 02/25] Loss: 0.6351 | Val IoU: 28.12% | Val Dice: 43.90% | Best IoU: 28.12% | 17.1s
+  [Epoch 03/25] Loss: 0.6085 | Val IoU: 31.13% | Val Dice: 47.47% | Best IoU: 31.13% | 17.5s
+  [Epoch 04/25] Loss: 0.5861 | Val IoU: 33.74% | Val Dice: 50.46% | Best IoU: 33.74% | 17.2s
+  [Epoch 05/25] Loss: 0.5673 | Val IoU: 31.56% | Val Dice: 47.98% | Best IoU: 33.74% | 17.1s
+  [Epoch 06/25] Loss: 0.5487 | Val IoU: 35.40% | Val Dice: 52.29% | Best IoU: 35.40% | 17.5s
+  [Epoch 07/25] Loss: 0.5313 | Val IoU: 36.35% | Val Dice: 53.31% | Best IoU: 36.35% | 17.3s
+  [Epoch 08/25] Loss: 0.5187 | Val IoU: 35.88% | Val Dice: 52.81% | Best IoU: 36.35% | 17.2s
+  [Epoch 09/25] Loss: 0.5014 | Val IoU: 35.03% | Val Dice: 51.88% | Best IoU: 36.35% | 17.1s
+  [Epoch 10/25] Loss: 0.4886 | Val IoU: 38.67% | Val Dice: 55.77% | Best IoU: 38.67% | 17.4s
+  [Epoch 11/25] Loss: 0.4741 | Val IoU: 36.96% | Val Dice: 53.97% | Best IoU: 38.67% | 17.2s
+  [Epoch 12/25] Loss: 0.4606 | Val IoU: 38.85% | Val Dice: 55.96% | Best IoU: 38.85% | 17.4s
+  [Epoch 13/25] Loss: 0.4499 | Val IoU: 39.62% | Val Dice: 56.76% | Best IoU: 39.62% | 17.1s
+  [Epoch 14/25] Loss: 0.4400 | Val IoU: 39.54% | Val Dice: 56.67% | Best IoU: 39.62% | 17.2s
+  [Epoch 15/25] Loss: 0.4331 | Val IoU: 40.21% | Val Dice: 57.35% | Best IoU: 40.21% | 17.2s
+  [Epoch 16/25] Loss: 0.4189 | Val IoU: 38.87% | Val Dice: 55.98% | Best IoU: 40.21% | 16.9s
+  [Epoch 17/25] Loss: 0.4128 | Val IoU: 40.19% | Val Dice: 57.34% | Best IoU: 40.21% | 17.0s
+  [Epoch 18/25] Loss: 0.4060 | Val IoU: 40.94% | Val Dice: 58.10% | Best IoU: 40.94% | 17.5s
+  [Epoch 19/25] Loss: 0.4004 | Val IoU: 39.73% | Val Dice: 56.87% | Best IoU: 40.94% | 17.0s
+  [Epoch 20/25] Loss: 0.3955 | Val IoU: 40.65% | Val Dice: 57.81% | Best IoU: 40.94% | 16.9s
+  [Epoch 21/25] Loss: 0.3921 | Val IoU: 40.97% | Val Dice: 58.12% | Best IoU: 40.97% | 17.4s
+  [Epoch 22/25] Loss: 0.3871 | Val IoU: 40.94% | Val Dice: 58.10% | Best IoU: 40.97% | 17.8s
+  [Epoch 23/25] Loss: 0.3873 | Val IoU: 41.30% | Val Dice: 58.46% | Best IoU: 41.30% | 17.3s
+  [Epoch 24/25] Loss: 0.3847 | Val IoU: 41.31% | Val Dice: 58.46% | Best IoU: 41.31% | 17.2s
+  [Epoch 25/25] Loss: 0.3835 | Val IoU: 41.33% | Val Dice: 58.48% | Best IoU: 41.33% | 18.8s
+[SimCLR | fraction=5% | seed=42 | enc_lr=0.0001 | dec_lr=0.001] Train tiles: 2355 | Val tiles: 8343
+Loaded SSL encoder from results\01_subset_10k_pretrain\encoder_ssl_full.pt (missing=['fc.weight', 'fc.bias'], unexpected=[])
+  [Epoch 01/25] Loss: 0.6239 | Val IoU: 33.82% | Val Dice: 50.55% | Best IoU: 33.82% | 44.1s
+  [Epoch 02/25] Loss: 0.5277 | Val IoU: 37.55% | Val Dice: 54.60% | Best IoU: 37.55% | 27.3s
+  [Epoch 03/25] Loss: 0.4574 | Val IoU: 40.26% | Val Dice: 57.40% | Best IoU: 40.26% | 26.3s
+  [Epoch 04/25] Loss: 0.4008 | Val IoU: 43.13% | Val Dice: 60.27% | Best IoU: 43.13% | 26.5s
+  [Epoch 05/25] Loss: 0.3569 | Val IoU: 41.82% | Val Dice: 58.98% | Best IoU: 43.13% | 27.6s
+  [Epoch 06/25] Loss: 0.3287 | Val IoU: 44.38% | Val Dice: 61.48% | Best IoU: 44.38% | 25.8s
+  [Epoch 07/25] Loss: 0.3041 | Val IoU: 44.35% | Val Dice: 61.45% | Best IoU: 44.38% | 28.5s
+  [Epoch 08/25] Loss: 0.2925 | Val IoU: 47.28% | Val Dice: 64.20% | Best IoU: 47.28% | 27.1s
+  [Epoch 09/25] Loss: 0.2794 | Val IoU: 47.62% | Val Dice: 64.52% | Best IoU: 47.62% | 26.2s
+  [Epoch 10/25] Loss: 0.2676 | Val IoU: 47.77% | Val Dice: 64.65% | Best IoU: 47.77% | 27.4s
+  [Epoch 11/25] Loss: 0.2626 | Val IoU: 48.81% | Val Dice: 65.60% | Best IoU: 48.81% | 27.0s
+  [Epoch 12/25] Loss: 0.2526 | Val IoU: 48.82% | Val Dice: 65.61% | Best IoU: 48.82% | 26.9s
+  [Epoch 13/25] Loss: 0.2454 | Val IoU: 48.17% | Val Dice: 65.02% | Best IoU: 48.82% | 26.9s
+  [Epoch 14/25] Loss: 0.2380 | Val IoU: 49.10% | Val Dice: 65.86% | Best IoU: 49.10% | 29.3s
+  [Epoch 15/25] Loss: 0.2301 | Val IoU: 50.31% | Val Dice: 66.94% | Best IoU: 50.31% | 27.3s
+  [Epoch 16/25] Loss: 0.2256 | Val IoU: 50.68% | Val Dice: 67.27% | Best IoU: 50.68% | 32.3s
+  [Epoch 17/25] Loss: 0.2194 | Val IoU: 50.30% | Val Dice: 66.94% | Best IoU: 50.68% | 31.8s
+  [Epoch 18/25] Loss: 0.2154 | Val IoU: 50.78% | Val Dice: 67.36% | Best IoU: 50.78% | 33.0s
+  [Epoch 19/25] Loss: 0.2117 | Val IoU: 50.76% | Val Dice: 67.34% | Best IoU: 50.78% | 28.1s
+  [Epoch 20/25] Loss: 0.2084 | Val IoU: 50.95% | Val Dice: 67.50% | Best IoU: 50.95% | 30.9s
+  [Epoch 21/25] Loss: 0.2062 | Val IoU: 50.94% | Val Dice: 67.50% | Best IoU: 50.95% | 30.1s
+  [Epoch 22/25] Loss: 0.2035 | Val IoU: 51.03% | Val Dice: 67.57% | Best IoU: 51.03% | 27.3s
+  [Epoch 23/25] Loss: 0.2018 | Val IoU: 50.86% | Val Dice: 67.43% | Best IoU: 51.03% | 26.8s
+  [Epoch 24/25] Loss: 0.2004 | Val IoU: 51.01% | Val Dice: 67.56% | Best IoU: 51.03% | 26.5s
+  [Epoch 25/25] Loss: 0.1999 | Val IoU: 51.02% | Val Dice: 67.57% | Best IoU: 51.03% | 26.6s
+=== 8x D4 TTA on Differential-LR SimCLR ===
+[Random-Init + 8x TTA] t=0.50 IoU: 36.56% (Dice: 53.54%) | Cal (t=0.50) IoU: 36.56% (Dice: 53.54%)
+[ImageNet    + 8x TTA] t=0.50 IoU: 49.10% (Dice: 65.86%) | Cal (t=0.50) IoU: 49.10% (Dice: 65.86%)
+[SimCLR      + 8x TTA] t=0.50 IoU: 43.78% (Dice: 60.90%) | Cal (t=0.45) IoU: 43.87% (Dice: 60.99%)
+Saved TTA comparison grid to results\04_part1_extensions\comparison_8x_tta_difflr_1pct.png
+[Random-Init + 8x TTA] t=0.50 IoU: 50.03% (Dice: 66.69%) | Cal (t=0.40) IoU: 50.50% (Dice: 67.11%)
+[ImageNet    + 8x TTA] t=0.50 IoU: 56.96% (Dice: 72.58%) | Cal (t=0.40) IoU: 57.51% (Dice: 73.03%)
+[SimCLR      + 8x TTA] t=0.50 IoU: 52.33% (Dice: 68.71%) | Cal (t=0.35) IoU: 53.33% (Dice: 69.56%)
+Saved TTA comparison grid to results\04_part1_extensions\comparison_8x_tta_difflr_5pct.png
